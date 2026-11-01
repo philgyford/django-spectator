@@ -17,6 +17,8 @@ INSTALLED_APPS = (
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "django.contrib.sitemaps",  # Required for testing sitemaps
+    "django.contrib.sites",  # Required for testing sitemaps
     "spectator.core",
     "spectator.events",
     "spectator.reading",
@@ -76,3 +78,5 @@ STATIC_URL = "/static/"
 MEDIA_ROOT = tempfile.mkdtemp()
 
 MEDIA_URL = "/media/"
+
+SITE_ID = 1  # Required for testing sitemaps

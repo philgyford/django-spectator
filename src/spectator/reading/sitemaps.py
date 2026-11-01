@@ -19,7 +19,7 @@ class PublicationSeriesSitemap(Sitemap):
     priority = 0.5
 
     def items(self):
-        return PublicationSeries.visible_objects.all()
+        return PublicationSeries.objects.all()
 
     def lastmod(self, obj):
         return obj.time_modified
