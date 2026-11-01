@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - None
 
+## [15.7.1] - 2026-11-01
+
+### Fixed
+
+- An error in `PublicationSeriesSitemap` causd an exception when requesting
+  sitemaps that used it (#96).
+
 ## [15.7.0] - 2026-08-11
 
 ### Added
